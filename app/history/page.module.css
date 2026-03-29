@@ -1,0 +1,95 @@
+.main {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.loading {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 2rem;
+}
+
+.empty {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+}
+
+.empty a {
+  color: var(--accent);
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+.list {
+  list-style: none;
+}
+
+.item {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.direction {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.date {
+  color: var(--text-secondary);
+}
+
+.text {
+  font-size: 0.95rem;
+}
+
+.source {
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.arrow {
+  color: var(--text-secondary);
+  margin: 0.5rem 0;
+}
+
+.translated {
+  color: var(--text-secondary);
+}
+
+.deleteButton {
+  margin-top: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+
+.deleteButton:hover {
+  color: #c0392b;
+  border-color: #c0392b;
+}
