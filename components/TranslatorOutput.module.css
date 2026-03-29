@@ -1,0 +1,50 @@
+.container {
+  position: relative;
+}
+
+.output {
+  width: 100%;
+  min-height: 120px;
+  padding: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.output.hasValue {
+  background: white;
+}
+
+.placeholder {
+  color: var(--text-secondary);
+}
+
+.loading {
+  color: var(--accent);
+}
+
+.copyButton {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+
+.copyButton:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.copyButton.copied {
+  color: #5a9a5a;
+  border-color: #5a9a5a;
+}
