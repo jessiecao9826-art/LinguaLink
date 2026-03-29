@@ -1,9 +1,7 @@
 'use client';
 
-import { useState } from 'react';
 import styles from './LanguageSlider.module.css';
 
-export type { Language } from '@/types';
 interface LanguageSliderProps {
   value: 'zh-en' | 'en-zh';
   onChange: (direction: 'zh-en' | 'en-zh') => void;

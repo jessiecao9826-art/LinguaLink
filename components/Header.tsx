@@ -1,3 +1,5 @@
+'use client';
+
 import Link from 'next/link';
 import styles from './Header.module.css';
 
@@ -18,7 +20,10 @@ export default function Header({ showBack, showLogout }: HeaderProps) {
           <Link href="/" className={styles.navLink}>返回</Link>
         )}
         {showLogout ? (
-          <button className={styles.navLink}>退出</button>
+          <button className={styles.navLink} onClick={async () => {
+            await fetch('/api/auth/logout', { method: 'POST' });
+            window.location.href = '/';
+          }}>退出</button>
         ) : (
           <Link href="/auth/login" className={styles.navLink}>登录</Link>
         )}

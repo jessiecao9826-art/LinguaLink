@@ -1,0 +1,225 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/Header.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.Header_header__KwdYD {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-primary);
+}
+
+.Header_logo____uDV a {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.Header_nav__tNWGY {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.Header_navLink__Rvw2c {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  transition: color 0.2s;
+}
+
+.Header_navLink__Rvw2c:hover {
+  color: var(--accent);
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/LanguageSlider.module.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************/
+.LanguageSlider_container__nt_qa {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.LanguageSlider_langButton__SFbL7 {
+  font-family: 'Noto Serif SC', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+
+.LanguageSlider_langButton__SFbL7:hover {
+  color: var(--text-primary);
+}
+
+.LanguageSlider_langButton__SFbL7.LanguageSlider_active__3eiSe {
+  color: var(--accent);
+}
+
+.LanguageSlider_slider__DSVwv {
+  width: 60px;
+  height: 28px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  cursor: pointer;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.LanguageSlider_slider__DSVwv:hover {
+  background: var(--border);
+}
+
+.LanguageSlider_thumb__YdFaY {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  background: var(--accent);
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.LanguageSlider_thumb__YdFaY.LanguageSlider_right__dpxn9 {
+  transform: translateX(32px);
+}
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/TranslatorInput.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.TranslatorInput_textarea__Okuj5 {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  resize: vertical;
+  min-height: 120px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.TranslatorInput_textarea__Okuj5:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.1);
+}
+
+.TranslatorInput_textarea__Okuj5::placeholder {
+  color: var(--text-secondary);
+}
+/*!**********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./components/TranslatorOutput.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************/
+.TranslatorOutput_container__o8cHf {
+  position: relative;
+}
+
+.TranslatorOutput_output__tLIYR {
+  width: 100%;
+  min-height: 120px;
+  padding: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.TranslatorOutput_output__tLIYR.TranslatorOutput_hasValue__88lZP {
+  background: white;
+}
+
+.TranslatorOutput_placeholder__pdsuT {
+  color: var(--text-secondary);
+}
+
+.TranslatorOutput_loading__obMt4 {
+  color: var(--accent);
+}
+
+.TranslatorOutput_copyButton__mWWkj {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.2s;
+}
+
+.TranslatorOutput_copyButton__mWWkj:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.TranslatorOutput_copyButton__mWWkj.TranslatorOutput_copied__8fQtA {
+  color: #5a9a5a;
+  border-color: #5a9a5a;
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[7].use[3]!./app/page.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+.page_main__nw1Wk {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.page_container__jZF7q {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.page_card__Cf__u {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 12px var(--shadow);
+}
+
+.page_inputSection__ENAEl {
+  margin-top: 1.5rem;
+}
+
+.page_outputSection__kLu4U {
+  margin-top: 1rem;
+}
+
+.page_translateButton__8nKRE {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+  background: var(--accent);
+  border-radius: var(--radius);
+  transition: background 0.2s, transform 0.1s;
+}
+
+.page_translateButton__8nKRE:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.page_translateButton__8nKRE:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.page_translateButton__8nKRE:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

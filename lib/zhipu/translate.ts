@@ -24,7 +24,7 @@ export async function translateWithZhipu({ text, source_lang, target_lang }: Tra
       'Content-Type': 'application/json',
     },
     body: JSON.stringify({
-      model: 'glm-4-flash',
+      model: 'glm-4',
       messages: [{ role: 'user', content: prompt }],
       temperature: 0.3,
     }),

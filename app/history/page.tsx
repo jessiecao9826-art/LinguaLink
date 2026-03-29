@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Header from '@/components/Header';
+import HistoryList from '@/components/HistoryList';
 import styles from './page.module.css';
 import type { Translation } from '@/types';
 
@@ -17,6 +18,7 @@ export default function HistoryPage() {
         const data = await res.json();
         setUser(data.user);
       }
+      setLoading(false);
     };
     checkUser();
   }, []);
@@ -50,6 +52,11 @@ export default function HistoryPage() {
 
         {loading ? (
           <div className={styles.loading}>加载中...</div>
+        ) : !user ? (
+          <div className={styles.empty}>
+            <p>请登录后查看云端历史记录</p>
+            <a href="/auth/login">登录</a>
+          </div>
         ) : history.length === 0 ? (
           <div className={styles.empty}>
             <p>暂无翻译记录</p>

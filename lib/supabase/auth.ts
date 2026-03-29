@@ -1,10 +1,15 @@
 import { NextRequest } from 'next/server';
-import { cookies } from 'next/headers';
 import { supabase } from './client';
 
 export async function getAuthUser(request: NextRequest) {
-  const cookieStr = request.headers.get('cookie') || '';
-  const token = cookieStr.split(';').find(c => c.trim().startsWith('sb-access-token='))?.split('=')[1];
+  // Parse cookies manually and get the access token
+  const cookies = Object.fromEntries(
+    request.headers.get('cookie')?.split('; ').map(c => {
+      const [k, ...v] = c.split('=');
+      return [k, v.join('=')];
+    }) || []
+  );
+  const token = cookies['sb-access-token'];
   if (!token) return null;
 
   const { data: { user }, error } = await supabase.auth.getUser(token);

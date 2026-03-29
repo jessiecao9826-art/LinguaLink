@@ -3,8 +3,12 @@
 import { useHistory } from '@/hooks/useHistory';
 import styles from './HistoryList.module.css';
 
-export default function HistoryList() {
-  const { history, deleteHistory } = useHistory();
+interface HistoryListProps {
+  userId?: string;
+}
+
+export default function HistoryList({ userId }: HistoryListProps) {
+  const { history, deleteHistory } = useHistory(userId);
   const displayHistory = history.slice(0, 5);
 
   if (displayHistory.length === 0) {

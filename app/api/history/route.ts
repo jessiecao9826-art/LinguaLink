@@ -31,6 +31,10 @@ export async function POST(request: NextRequest) {
   const body = await request.json();
   const { id, source_text, translated_text, source_lang, target_lang } = body;
 
+  if (!source_text || !translated_text || !source_lang || !target_lang) {
+    return NextResponse.json({ error: 'Missing required fields' }, { status: 400 });
+  }
+
   const { data, error } = await supabase
     .from('translation_history')
     .insert({
