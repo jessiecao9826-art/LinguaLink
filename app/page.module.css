@@ -1,0 +1,51 @@
+.main {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 12px var(--shadow);
+}
+
+.inputSection {
+  margin-top: 1.5rem;
+}
+
+.outputSection {
+  margin-top: 1rem;
+}
+
+.translateButton {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.85rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+  background: var(--accent);
+  border-radius: var(--radius);
+  transition: background 0.2s, transform 0.1s;
+}
+
+.translateButton:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.translateButton:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.translateButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
