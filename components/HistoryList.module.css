@@ -1,0 +1,90 @@
+.container {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.list {
+  list-style: none;
+}
+
+.item {
+  position: relative;
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius);
+  transition: background 0.2s;
+}
+
+.item:hover {
+  background: var(--border);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+  font-size: 0.8rem;
+}
+
+.direction {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.date {
+  color: var(--text-secondary);
+}
+
+.text {
+  font-size: 0.9rem;
+}
+
+.source {
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.translated {
+  color: var(--text-secondary);
+}
+
+.deleteButton {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 20px;
+  height: 20px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.deleteButton:hover {
+  color: #c0392b;
+  background: rgba(192, 57, 43, 0.1);
+}
+
+.viewMore {
+  display: block;
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.viewMore:hover {
+  text-decoration: underline;
+}
