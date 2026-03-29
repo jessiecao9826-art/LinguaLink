@@ -43,3 +43,43 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+/* 淡入动画 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* 滑块动画 */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* 纸页翻起效果 */
+@keyframes lift {
+  0%, 100% {
+    transform: translateY(0);
+    box-shadow: 0 2px 12px var(--shadow);
+  }
+  50% {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px var(--shadow);
+  }
+}
